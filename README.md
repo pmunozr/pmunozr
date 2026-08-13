@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hola! Bienvenido a mi perfil!
+
+Actualmente estoy brindando asesoría en política estratégica en un organismo público.
+
+También estoy cursando el 2do semestre del Magíster en Ciencia Política con mención en Relaciones Internacionales, en el Instituto de Ciencia Política de la Universidad Católica. 
 
 <!--
 **pmunozr/pmunozr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
